@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    />
+</head>
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Weather Card -->
+        <div class="weather-card">
+
+            <h1 class="title">Weather App</h1>
+
+            <!-- Search Box -->
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                />
+
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <!-- Loading -->
+            <div id="loading" class="loading hidden">
+                Loading weather...
+            </div>
+
+            <!-- Error Message -->
+            <div id="error" class="error hidden">
+                City not found!
+            </div>
+
+            <!-- Weather Info -->
+            <div class="weather-info hidden" id="weatherInfo">
+
+                <h2 id="cityName">Delhi</h2>
+
+                <img id="weatherIcon" src="" alt="Weather Icon" />
+
+                <h1 id="temperature">25°C</h1>
+
+                <p id="condition">Cloudy</p>
+
+                <!-- Extra Details -->
+                <div class="details">
+
+                    <div class="detail-card">
+                        <h3>Humidity</h3>
+                        <p id="humidity">60%</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <h3>Wind Speed</h3>
+                        <p id="windSpeed">10 km/h</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JS File -->
+    <script src="script.js"></script>
+</body>
+</html>
